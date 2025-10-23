@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>أكاديمية سنبلة - التدريب والتطوير</title>
+    <style>
+        /* التصميم العام للصفحة */
+        body {
+            font-family: 'Roboto', sans-serif;
+            margin: 0;
+            padding: 0;
+            background: radial-gradient(circle, rgba(0, 136, 255, 1) 0%, rgba(0, 72, 191, 1) 100%);
+            color: #fff;
+            overflow: hidden;
+            animation: backgroundAnimation 15s infinite alternate;
+        }
+
+        /* تأثر الحركة الخلفية */
+        @keyframes backgroundAnimation {
+            0% { background: radial-gradient(circle, rgba(0, 136, 255, 1) 0%, rgba(0, 72, 191, 1) 100%); }
+            50% { background: radial-gradient(circle, rgba(255, 98, 246, 1) 0%, rgba(255, 5, 5, 1) 100%); }
+            100% { background: radial-gradient(circle, rgba(0, 136, 255, 1) 0%, rgba(0, 72, 191, 1) 100%); }
+        }
+
+        /* التصميم للعناصر الرئيسية */
+        .header {
+            padding: 50px;
+            text-align: center;
+            z-index: 100;
+            position: relative;
+            box-shadow: 0 0 50px rgba(0, 0, 0, 0.4);
+            animation: fadeIn 2s ease-out;
+        }
+
+        /* تأثير fadeIn للنصوص */
+        @keyframes fadeIn {
+            0% { opacity: 0; }
+            100% { opacity: 1; }
+        }
+
+        .header img {
+            width: 160px;
+            animation: spin 10s infinite linear;
+        }
+
+        /* تأثير التدوير المستمر للشعار */
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        /* محتوى النص */
+        .content {
+            font-size: 50px;
+            font-weight: bold;
+            margin-top: 50px;
+            padding: 0 20px;
+            background: linear-gradient(135deg, #f06, #ffba00);
+            -webkit-background-clip: text;
+            color: transparent;
+            text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.5); /* إضافة تأثير الظل للنص */
+            animation: moveUp 3s ease-out;
+        }
+
+        /* حركة انتقال النص */
+        @keyframes moveUp {
+            0% { transform: translateY(50px); opacity: 0; }
+            100% { transform: translateY(0); opacity: 1; }
+        }
+
+        /* الفوتر */
+        .footer {
+            position: fixed;
+            bottom: 50px;
+            left: 0;
+            right: 0;
+            background: rgba(0, 0, 0, 0.7);
+            padding: 15px;
+            color: #fff;
+            font-size: 18px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-radius: 30px;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.8);
+            animation: fadeIn 3s ease-out;
+        }
+
+        .footer a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: bold;
+            transition: transform 0.3s ease, color 0.3s ease;
+        }
+
+        .footer a:hover {
+            color: #ffba00;
+            transform: scale(1.1);
+        }
+
+        /* الزر التفاعلي */
+        .button {
+            background-color: #00c6ff;
+            border: none;
+            color: white;
+            padding: 20px 40px;
+            font-size: 22px;
+            cursor: pointer;
+            border-radius: 50px;
+            margin-top: 60px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .button:hover {
+            transform: scale(1.1);
+            box-shadow: 0 0 20px rgba(0, 200, 255, 0.6);
+        }
+    </style>
+    <script>
+        // إعداد الخدمة للعمل بدون انترنت
+        if ('serviceWorker' in navigator) {
+            navigator.serviceWorker.register('service-worker.js')
+            .then(function() {
+                console.log('Service Worker Registered');
+            }).catch(function(error) {
+                console.log('Service Worker Registration Failed:', error);
+            });
+        }
+    </script>
+</head>
+<body>
+    <!-- كائن ثلاثي الأبعاد لتأثير إضافي -->
+    <div class="cube"></div>
+
+    <div class="header">
+        <img src="https://www2.0zz0.com/2025/10/21/21/791998482.png" alt="Logo">
+    </div>
+
+    <div class="content">
+        🌷 أكاديمية سنبلة الدولية للتدريب والتطوير 🌷
+    </div>
+
+    <!-- زر الانضمام الآن مع رابط WhatsApp -->
+    <a href="https://wa.me/9647712107222" target="_blank">
+        <button class="button">
+            قم بالانضمام الآن
+        </button>
+    </a>
+
+    <div class="footer">
+        <div>
+            المطور: <a href="https://wa.me/9647828307442" target="_blank">علي الجبوري🦅</a>
+        </div>
+    </div>
+
+    <script>
+        // إعداد الخدمة للتخزين المؤقت (cache) للعمل بدون انترنت
+        if ('serviceWorker' in navigator) {
+            navigator.serviceWorker.register('data-service-worker.js')
+            .then(function() {
+                console.log('Data Service Worker Registered');
+            }).catch(function(error) {
+                console.log('Data Service Worker Registration Failed:', error);
+            });
+        }
+    </script>
+</body>
+</html>
